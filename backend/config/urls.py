@@ -6,9 +6,9 @@ from django.conf.urls.static import static
 urlpatterns =[
     path("admin/", admin.site.urls),
     path("api/auth/", include("users.urls")),
-    path("api/music/", include("music.urls")),
-    path("api/playlist/", include("playlists.url")),
-    path("api/library/", include("library.urls")),
+    #path("api/music/", include("music.urls")),
+    #path("api/playlist/", include("playlists.url")),
+    #path("api/library/", include("library.urls")),
 ]
 
 if settings.DEBUG:
