@@ -19,7 +19,7 @@ INSTALLED_APPS = [
     "rest_framework_simplejwt",
     "corsheaders",
     "users",
-    #"music",
+    "music",
     #"playlists",
     #"library",
 ]
